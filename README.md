@@ -1,41 +1,41 @@
 # smartfolio
 
-Smartfolio est un SaaS qui automatise la création de CV numériques personnalisés pour les développeurs et les étudiants en informatique. Ce dépot open-source propose la vitrine web historique ainsi qu'un backend Flask minimal permettant de parcourir l'interface sans connecter les services propriétaires.
+Smartfolio is a SaaS that automates the creation of personalized digital CVs for developers and computer science students. This open-source repository contains the original web front end and a minimal Flask backend that lets you browse the interface without connecting the proprietary services.
 
-![apercu de la landing page](templates/portfolio_landing.png)
+![preview of the landing page](templates/portfolio_landing.png)
 
 
-## Contenu
+## Contents
 
-- Frontend complet (gabarits HTML, CSS, JS) provenant de l'application originale.
-- Backend Flask reduit (`main.py`) avec des réponses factices afin de conserver les parcours utilisateurs.
-- Deux captures (`templates/portfolio_landing.png` et `templates/portfolio_example.png`) illustrent la page d'accueil et un exemple du produit géneré.
+- Full front end (HTML, CSS, JS templates) from the original application.
+- Reduced Flask backend (`main.py`) with dummy responses so the user flows still work.
+- Two screenshots (`templates/portfolio_landing.png` and `templates/portfolio_example.png`) show the home page and an example of the generated product.
 - TikTok: [@smartfolio.ai](https://www.tiktok.com/@smartfolio.ai)
 
-## Exemple d'un portfolio généré sur mesure
-![exemple d'un portfolio généré sur mesure](templates/portfolio_example.png)
+## Example of a custom-generated portfolio
+![example of a custom-generated portfolio](templates/portfolio_example.png)
 
 
-## Demarrage rapide
+## Quick start
 
 ```bash
 python -m venv .venv
 .venv\Scripts\activate  # Windows
 pip install -r requirements.txt
-set STATIC_WEBSITE_PASSWORD=demo  # facultatif : changez le mot de passe de la demo
+set STATIC_WEBSITE_PASSWORD=demo  # optional: change the demo password
 python main.py
 ```
 
-Ensuite, ouvrez http://localhost:5000 dans votre navigateur et connectez-vous avec n'importe quel nom d'entreprise et le mot de passe defini (par defaut `demo`).
+Then open http://localhost:5000 in your browser and log in with any company name and the password you set (`demo` by default).
 
-## Personnalisation
+## Customization
 
-- `STATIC_WEBSITE_PASSWORD` permet de fixer un mot de passe simple pour la version deployee.
-- `STATIC_WEBSITE_SECRET` vous laisse definir une cle secrete Flask personnalisee (sinon valeur par defaut `change-me` utilisee).
-- Les assets se trouvent dans `static/` et les gabarits dans `templates/`.
+- `STATIC_WEBSITE_PASSWORD` sets a simple password for the deployed version.
+- `STATIC_WEBSITE_SECRET` lets you set a custom Flask secret key (otherwise the default value `change-me` is used).
+- Assets are in `static/` and templates are in `templates/`.
 
-Les intégrations IA et automations ont ete retirées pour éviter toute fuite de cles ou de données sensibles. Vous pouvez reconnecter vos propres services en ajoutant vos endpoints dans `main.py`.
+The AI integrations and automations were removed to avoid any leak of keys or sensitive data. You can reconnect your own services by adding your endpoints in `main.py`.
 
-## Etat du projet
+## Project status
 
-La plateforme n'est plus hébergée aujourd'hui, mais la présence en ligne continue via TikTok (@smartfolio.ai). Ce dépot sert de reference pour toute relance ou reutilisation future.
+The platform is no longer hosted, but the online presence continues through TikTok (@smartfolio.ai). This repository serves as a reference for any relaunch or future reuse.
